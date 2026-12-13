@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@import "./styles/fonts.css";
+
+/* ---------------------------------------------------------------------------
+   Type scale
+   One lever for every text size on the site. Only font sizes move: colours,
+   spacing, radii and layout are untouched, and every size is multiplied by
+   the same factor so the type hierarchy keeps its proportions. Tailwind stores
+   each text size's line-height as a ratio, so line-heights follow along.
+   Keep in sync with TYPE_SCALE in src/styles/theme.js, which does the same
+   for the Material UI text.
+   --------------------------------------------------------------------------- */
+:root {
+  --type-scale: 0.94;
+  /* Extra step for the display sizes only (text-2xl and up), so headlines stop
+     shouting while body copy keeps a readable 14px. */
+  --display-tighten: 0.94;
+}
+
+/* The second half of the same lever: a 15px root instead of 16px. Every rem on
+   the site is measured from this, so type, icons, spacing and radii all come
+   down by the same 6.25% together and the layout keeps its proportions. */
+html {
+  font-size: 93.75%;
+}
+
+@theme {
+  --text-xs: calc(0.75rem * var(--type-scale));
+  --text-sm: calc(0.875rem * var(--type-scale));
+  --text-base: calc(1rem * var(--type-scale));
+  --text-lg: calc(1.125rem * var(--type-scale));
+  --text-xl: calc(1.25rem * var(--type-scale));
+  --text-2xl: calc(1.5rem * var(--type-scale) * var(--display-tighten));
+  --text-3xl: calc(1.875rem * var(--type-scale) * var(--display-tighten));
+  --text-4xl: calc(2.25rem * var(--type-scale) * var(--display-tighten));
+  --text-5xl: calc(3rem * var(--type-scale) * var(--display-tighten));
+  --text-6xl: calc(3.75rem * var(--type-scale) * var(--display-tighten));
+  --text-7xl: calc(4.5rem * var(--type-scale) * var(--display-tighten));
+  --text-8xl: calc(6rem * var(--type-scale) * var(--display-tighten));
+  --text-9xl: calc(8rem * var(--type-scale) * var(--display-tighten));
+}
+
+body {
+  /* font-family: "Poppins", sans-serif !important; */
+    /* font-family: var(--font-poppins)!important; */
+
+}
+
+@theme {
+   /* --font-poppins: "Poppins", sans-serif; */
+  /* --color-primary: #4f46e5;
+  --color-hover-pri: #5356eb;
+  --color-active-pri: #3730a3;
+
+  --color-secondary: #f3f4f6;
+  --color-hover-sec: #e5e7eb;
+  --color-active-sec: #d1d5db; */
+}
+
+/* .flexItemCenter {
+  @apply flex items-center flex-wrap;
+} */
+
+/* .textSort {
+  @apply block
+    text-[#4B5563]
+    text-base
+     leading-6
+    font-medium
+    text-nowrap;
+} */
+
+
+
+
+
+
+
+
+
+@layer base {
+  
+  /* input:-webkit-autofill,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+    -webkit-text-fill-color: #000 !important;
+  } */
+
+  /* input:-moz-autofill, */
+  /* textarea:-moz-autofill, */
+  /* select:-moz-autofill {
+    box-shadow: 0 0 0px 1000px white inset !important;
+    -moz-text-fill-color: inherit !important; */
+  /* } */
+
+}
+
+
+/* @import "./styles/fonts.css"; */
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+@theme {
+  --color-primary: #4f46e5;
+  --color-hover-pri: #5356eb;
+  --color-active-pri: #3730a3;
+
+  --color-secondary: #f3f4f6;
+  --color-hover-sec: #e5e7eb;
+  --color-active-sec: #d1d5db;
+
+  --color-error: #4f46e5;
+}
+
+/* يمكنك تفعيل هذه إذا أردت اظهار الأخطاء */
+/* .input-error {
+  color: red !important;
+  border-color: red !important;
+  -webkit-text-fill-color: red !important;
+} */
+
+.flexItemCenter {
+  @apply flex items-center flex-wrap;
+}
+
+.textSort {
+  @apply block
+    text-[#4B5563]
+    text-base
+    leading-6
+    font-medium
+    text-nowrap;
+}
+
+@layer base {
+  input:-webkit-autofill,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+    -webkit-text-fill-color: inherit !important;
+  }
+
+  input:-moz-autofill,
+  textarea:-moz-autofill,
+  select:-moz-autofill {
+    box-shadow: 0 0 0px 1000px white inset !important;
+    -moz-text-fill-color: inherit !important;
+  }
+}
+
+/* [data-error="yes"] {
+  color: red !important;
+} */
