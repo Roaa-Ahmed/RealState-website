@@ -10,7 +10,7 @@ npm install
 npm run dev
 ```
 
-Open the address Vite prints (usually http://localhost:5173).
+Open the address Vite prints (usually http://localhost:3001).
 
 ```bash
 npm run build     # production build into dist/
